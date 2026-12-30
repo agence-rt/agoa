@@ -82,6 +82,16 @@
       "exe": "AGOA ML.exe"
     },
     {
+      "id": "wiki",
+      "onglet": "test",
+      "code": "WIKI",
+      "nom": "AGOA WIKI",
+      "description": "Wiki de l'agence : fonctionnement, organisation et procédures, à compléter par toute l'équipe",
+      "repo": "agence-rt/AGOA-wiki",
+      "asset": "AGOA-WIKI-Setup-*.exe",
+      "exe": "AGOA WIKI.exe"
+    },
+    {
       "id": "cg",
       "code": "CG",
       "onglet": "admin",
